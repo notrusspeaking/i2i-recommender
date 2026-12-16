@@ -1,0 +1,39 @@
+{
+  "hybrid": {
+    "queries": 30000,
+    "positive_queries": 1655,
+    "ndcg10_all": 0.008306365910410224,
+    "ndcg10_positive": 0.15056856635184696,
+    "recall100_all": 0.018921916751603072,
+    "recall100_positive": 0.34299546981757834
+  },
+  "catboost": {
+    "queries": 30000,
+    "positive_queries": 1655,
+    "ndcg10_all": 0.008951053246215288,
+    "ndcg10_positive": 0.16225474162323786,
+    "recall100_all": 0.018921916751603072,
+    "recall100_positive": 0.34299546981757834
+  },
+  "popularity": {
+    "queries": 30000,
+    "positive_queries": 1655,
+    "ndcg10_all": 0.0006942728758335877,
+    "ndcg10_positive": 0.012585006812693433,
+    "recall100_all": 0.005853420447593877,
+    "recall100_positive": 0.10610429814369565
+  },
+  "batch_seconds": {
+    "median": 1.9077098125126213,
+    "max": 3.9083362501114607,
+    "batch_size": 3000
+  },
+  "protocol": {
+    "train_cutoff_days": -2,
+    "validation_cutoff_days": -1,
+    "target_hours": 24,
+    "anchor_lookback_hours": 6,
+    "seed": 42,
+    "candidate_limit": 100
+  }
+}

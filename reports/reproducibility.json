@@ -1,0 +1,17 @@
+{
+  "scope": "Repeat inference with saved model and indexes rebuilt from original parquet; prediction resumed from those persisted rebuilt indexes after interruption. Training itself was not rerun.",
+  "recomputed_indexes_from_raw_parquet": true,
+  "saved_model_sha256": "f874e37c03bd161495295cc51fb0095401621c770c9ba6a688db8d1786b2c0d1",
+  "files": {
+    "answer.csv": {
+      "first_sha256": "792313c1f876af362f43a86290d0a29d241defdcebbd576782f357262d8a74e1",
+      "repeat_sha256": "792313c1f876af362f43a86290d0a29d241defdcebbd576782f357262d8a74e1",
+      "byte_identical": true
+    },
+    "answer_extra.csv": {
+      "first_sha256": "2f40d76677facb418a1c6a2b2cb5e10f9e295e1d18920d93fa59562bb6cbba6d",
+      "repeat_sha256": "2f40d76677facb418a1c6a2b2cb5e10f9e295e1d18920d93fa59562bb6cbba6d",
+      "byte_identical": true
+    }
+  }
+}

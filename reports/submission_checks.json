@@ -1,0 +1,30 @@
+{
+  "answer": {
+    "missing_requests": 0,
+    "unknown_requests": 0,
+    "duplicate_requests": 0,
+    "duplicate_items": 0,
+    "too_many_items": 0,
+    "invalid_items": 0,
+    "wrong_group_or_anchor": 0,
+    "previously_contacted": 0,
+    "rows": 31038,
+    "fewer_than_10": 1,
+    "bytes": 4152861,
+    "sha256": "792313c1f876af362f43a86290d0a29d241defdcebbd576782f357262d8a74e1"
+  },
+  "answer_extra": {
+    "missing_requests": 0,
+    "unknown_requests": 0,
+    "duplicate_requests": 0,
+    "duplicate_items": 0,
+    "too_many_items": 0,
+    "invalid_items": 0,
+    "wrong_group_or_anchor": 0,
+    "previously_contacted": 0,
+    "rows": 539098,
+    "fewer_than_10": 13,
+    "bytes": 72125121,
+    "sha256": "2f40d76677facb418a1c6a2b2cb5e10f9e295e1d18920d93fa59562bb6cbba6d"
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.duckdb*
+cache/
+data/
+.DS_Store
+*.parquet

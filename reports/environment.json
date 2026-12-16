@@ -1,0 +1,24 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O",
+  "cpu_threads_used": 4,
+  "duckdb_memory_limit": "1800MB",
+  "input_files": {
+    "catalog.parquet": {
+      "bytes": 128118728,
+      "sha256": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec"
+    },
+    "history.parquet": {
+      "bytes": 1742818267,
+      "sha256": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249"
+    },
+    "requests.parquet": {
+      "bytes": 632141,
+      "sha256": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36"
+    },
+    "requests_extra.parquet": {
+      "bytes": 10694144,
+      "sha256": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+    }
+  }
+}

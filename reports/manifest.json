@@ -1,0 +1,74 @@
+{
+  ".gitignore": {
+    "bytes": 63,
+    "sha256": "467fc743c7fd2a760b4cb244810ef166534fbbb6cd78cf07f8cf8388b14eef42"
+  },
+  "README.md": {
+    "bytes": 12277,
+    "sha256": "10aee852b578eb2dce88bd846c9dd21db0168a56636637ba6d8f32642bd44568"
+  },
+  "answer.csv": {
+    "bytes": 4152861,
+    "sha256": "792313c1f876af362f43a86290d0a29d241defdcebbd576782f357262d8a74e1"
+  },
+  "answer_extra.csv": {
+    "bytes": 72125121,
+    "sha256": "2f40d76677facb418a1c6a2b2cb5e10f9e295e1d18920d93fa59562bb6cbba6d"
+  },
+  "docs/weights.md": {
+    "bytes": 6620,
+    "sha256": "481232868cbae8446a0d8cf7b25536d141bb00106400b06f642efc504a357675"
+  },
+  "main.py": {
+    "bytes": 24142,
+    "sha256": "4b3a3e5fe34113874c064963217a89aef31d38a78290f533707dfafe052847e7"
+  },
+  "model.cbm": {
+    "bytes": 335072,
+    "sha256": "f874e37c03bd161495295cc51fb0095401621c770c9ba6a688db8d1786b2c0d1"
+  },
+  "reports/environment.json": {
+    "bytes": 807,
+    "sha256": "9e4ab0b6cb9a9dd4270e37ed5b4974223b27649e781796d70284e359844852da"
+  },
+  "reports/feature_importance.csv": {
+    "bytes": 771,
+    "sha256": "32f7d826af337cfe1a6c6924f341fd1170c89d2121003e884ea84df979d6b2e0"
+  },
+  "reports/reproducibility.json": {
+    "bytes": 837,
+    "sha256": "5417288f0bb28dad4b0f9bf14da6c3364b59f99f7cffa3993c874f3923c9f836"
+  },
+  "reports/short_lists.json": {
+    "bytes": 1212,
+    "sha256": "fe3de77ecd6728e53951f71d36c99a2528acc065bb3f18239921147bede7c45a"
+  },
+  "reports/submission_checks.json": {
+    "bytes": 784,
+    "sha256": "e90c2c2b8a48e2315b8fcc87759df19fb2cd550d7e90f64d312202117a531ff6"
+  },
+  "reports/tests.log": {
+    "bytes": 1486,
+    "sha256": "77212503e4f47946cf5317f08e365bbd60aac71bb7da13ae66fcbccf4fa6a887"
+  },
+  "reports/validation.json": {
+    "bytes": 1040,
+    "sha256": "c04511b80735e22911103e40d2ab49533884676b07eeb030a6a64f35898ce820"
+  },
+  "requirements-lock.txt": {
+    "bytes": 332,
+    "sha256": "1dc809938491196ab2c125871f6cb1926b16a3273c7bb6ac32bf281c834f8d94"
+  },
+  "requirements.txt": {
+    "bytes": 88,
+    "sha256": "9052c8681d1c6955ac84b940e4e4c7392af46cdbb73d62353363c27a28eceb57"
+  },
+  "tests/test_pipeline.py": {
+    "bytes": 4090,
+    "sha256": "0f2ff6dcc2d1f1ed0640d02b1544867c6c3b3f4d2ac856fb45a55a8b2e240294"
+  },
+  "validation_model.cbm": {
+    "bytes": 334944,
+    "sha256": "4102a58a07b987c41ba1c2b3f40c76bd611a39cc028f67dd2e1a2404d51eaf2a"
+  }
+}

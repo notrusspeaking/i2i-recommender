@@ -1,0 +1,50 @@
+name: Restore version 1 prediction file
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - artifacts/answer_extra.csv.gz
+      - .github/workflows/materialize-baseline.yml
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6.0.1
+
+      - name: Restore and verify the prediction file
+        run: |
+          python3 - <<'PY'
+          import gzip
+          import hashlib
+          import shutil
+          from pathlib import Path
+
+          compressed = Path('artifacts/answer_extra.csv.gz')
+          destination = Path('answer_extra.csv')
+          with gzip.open(compressed, 'rb') as source, destination.open('wb') as target:
+              shutil.copyfileobj(source, target, length=1024 * 1024)
+
+          digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+          assert digest == '2f40d76677facb418a1c6a2b2cb5e10f9e295e1d18920d93fa59562bb6cbba6d', digest
+          assert destination.stat().st_size == 72125121
+          compressed.unlink()
+          Path('.github/workflows/materialize-baseline.yml').unlink()
+          print('The prediction file matches the local version 1 artifact.')
+          PY
+
+      - name: Commit and tag the exact version 1 snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          baseline_tree=$(git write-tree)
+          test "$baseline_tree" = 'a027bc57e88375401b73bddeb23ed768edde6f4b'
+          git commit -m 'Version 1.0.0: complete baseline and verified predictions'
+          git tag v1.0.0
+          git push origin HEAD:main refs/tags/v1.0.0

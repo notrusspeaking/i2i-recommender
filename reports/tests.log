@@ -1,0 +1,41 @@
+test_filters_cold_fallback_and_future_invariance (test_pipeline.PipelineTest.test_filters_cold_fallback_and_future_invariance) ... 18:46:08 item_stats: 6 rows, 0.0s
+18:46:08 popular: 5 rows, 0.0s
+18:46:08 local_popular: 5 rows, 0.0s
+18:46:08 fallback: 9 rows, 0.0s
+18:46:08 user_items: 5 rows, 0.0s
+18:46:08 personal: 4 rows, 0.0s
+18:46:08 co_ui: 8 rows, 0.0s
+18:46:08 co_degree: 6 rows, 0.0s
+18:46:08 co_pairs: 2 rows, 0.0s
+18:46:08 neighbors: 2 rows, 0.0s
+18:46:08 item_stats: 6 rows, 0.0s
+18:46:08 popular: 5 rows, 0.0s
+18:46:08 local_popular: 5 rows, 0.0s
+18:46:08 fallback: 9 rows, 0.0s
+18:46:08 user_items: 5 rows, 0.0s
+18:46:08 personal: 4 rows, 0.0s
+18:46:08 co_ui: 8 rows, 0.0s
+18:46:08 co_degree: 6 rows, 0.0s
+18:46:08 co_pairs: 2 rows, 0.0s
+18:46:08 neighbors: 2 rows, 0.0s
+18:46:08 predict 1/3
+18:46:08 predict 2/3
+18:46:08 predict 3/3
+18:46:08 item_stats: 6 rows, 0.0s
+18:46:08 popular: 5 rows, 0.0s
+18:46:08 local_popular: 5 rows, 0.0s
+18:46:08 fallback: 9 rows, 0.0s
+18:46:08 user_items: 5 rows, 0.0s
+18:46:08 personal: 4 rows, 0.0s
+18:46:08 co_ui: 8 rows, 0.0s
+18:46:08 co_degree: 6 rows, 0.0s
+18:46:08 co_pairs: 2 rows, 0.0s
+18:46:08 neighbors: 2 rows, 0.0s
+ok
+test_metrics_and_empty_queries (test_pipeline.PipelineTest.test_metrics_and_empty_queries) ... ok
+test_ties_and_top_k_are_deterministic (test_pipeline.PipelineTest.test_ties_and_top_k_are_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.339s
+
+OK
